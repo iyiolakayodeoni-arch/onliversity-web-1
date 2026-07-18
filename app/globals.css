@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --color-background: #070d09;
+  --color-surface: #0f1a13;
+  --color-surface-elevated: #14241a;
+  --color-border: #1f3826;
+  --color-border-bright: #2c4d38;
+  --color-foreground: #eef2ec;
+  --color-muted: #8fb89b;
+  --color-primary: #39ff6a;
+  --color-primary-dim: #1f7a3d;
+  --color-accent: #f2c078;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-background);
+  color: var(--color-foreground);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+/* Subtle grid texture used behind hero / section backgrounds */
+.bg-grid {
+  background-image:
+    linear-gradient(to right, rgba(57, 255, 106, 0.05) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(57, 255, 106, 0.05) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+/* Radial glow used sparingly behind the hero mark */
+.glow-primary {
+  background: radial-gradient(circle at center, rgba(57, 255, 106, 0.16), transparent 70%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
